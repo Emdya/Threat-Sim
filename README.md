@@ -1,6 +1,5 @@
-# Critical Response
+# Critical Response: A Terminal Based AI Policy Game
 
-A terminal based AI policy game.
 
 ## Overview
 
