@@ -7,7 +7,6 @@ You are the newly elected president of **<Insert Country Name Here>**, stepping 
 
 At the start of each term, you’re given four potential response options. These options refresh only at the beginning of a new term, and any unused ones carry forward, though you can never hold more than four at a time. Choosing whether to act or hold back is critical: do you use a powerful response now to neutralize a pressing danger, or save it to counter something more catastrophic later? Every decision carries weight and every move shapes the fate of your country.
 
-
 ## Usage
 
 ### 1. Set Up Environment
@@ -29,3 +28,7 @@ uv sync
 ```bash
 uv run main.py
 ```
+
+## Change Log
+
+- 0.0.1: Initial Proof of Concept
