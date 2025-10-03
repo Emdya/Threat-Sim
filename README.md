@@ -4,7 +4,10 @@ A terminal based AI policy game.
 
 ## Overview
 
-text
+You are the newly elected president of **<Insert Country Name Here>**, stepping into office at a time when the greatest challenges come not from traditional enemies, but from modern, AI-enabled threats. Each quarter of your four-year term, you’ll face a new crisis that could destabilize your nation or endanger its citizens. Your task is to outmaneuver these threats by making careful, strategic decisions that balance short-term survival with long-term stability.
+
+At the start of each term, you’re given four potential response options. These options refresh only at the beginning of a new term, and any unused ones carry forward, though you can never hold more than four at a time. Choosing whether to act or hold back is critical: do you use a powerful response now to neutralize a pressing danger, or save it to counter something more catastrophic later? Every decision carries weight and every move shapes the fate of your country.
+
 
 ## Usage
 
@@ -25,5 +28,5 @@ uv sync
 ### 3. Launch Game
 
 ```bash
-uv run critical_response.py
+uv run main.py
 ```
